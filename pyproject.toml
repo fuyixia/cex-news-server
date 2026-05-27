@@ -1,0 +1,6 @@
+[project]
+name = "cex-news-server"
+version = "0.1.0"
+description = "CEX Intelligence Brief - 交易所动态聚合页面"
+requires-python = ">=3.11"
+dependencies = []
